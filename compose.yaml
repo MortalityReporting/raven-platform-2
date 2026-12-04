@@ -87,11 +87,6 @@ services:
       - raven-network
     volumes:
       - postgres_data:/var/lib/postgresql
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
-      interval: 5s
-      timeout: 5s
-      retries: 10
 
   raven-import-api:
     image: ghcr.io/mortalityreporting/mdi-import:latest
