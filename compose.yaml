@@ -97,7 +97,7 @@ services:
       - FHIR_API_PASSWORD=secret
       - FHIR_API_USERNAME=client
       - FHIR_API_ENDPOINT=http://raven-fhir-server:9080/raven-fhir-server/fhir
-      - FHIR_FULL_URL_BASE=http://localhost:9080/mdi-fhir-server/fhir
+      - FHIR_FULL_URL_BASE=http://localhost:9080/raven-fhir-server/fhir
       - INCOMING_API_PATH=/upload-xlsx-file
     networks:
       - raven-network
