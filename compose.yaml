@@ -98,7 +98,9 @@ services:
       - FHIR_API_USERNAME=client
       - FHIR_API_ENDPOINT=http://raven-fhir-server:9080/raven-fhir-server/fhir
       - FHIR_FULL_URL_BASE=http://localhost:9080/raven-fhir-server/fhir
-      - INCOMING_API_PATH=/upload-xlsx-file
+      - INCOMING_API_PATH=/raven-import-api
+      - MAX_FILE_SIZE_BYTES=52428800
+      - FHIR_TIMEOUT_SECONDS=30
     networks:
       - raven-network
 
